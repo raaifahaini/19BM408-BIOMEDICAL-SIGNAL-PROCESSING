@@ -35,4 +35,5 @@ Spectral analysis helps in identifying EEG rhythms such as alpha and beta waves,
 # RESULT :
 The EEG signal spectrum was successfully obtained using FFT and frequency components were analyzed.
 
-![Uploading image.png…]()
+<img width="523" height="195" alt="image" src="https://github.com/user-attachments/assets/66bc10ad-9b90-41af-8345-d3affd614807" />
+
